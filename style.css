@@ -993,6 +993,7 @@ textarea{ resize:vertical; min-height:110px; }
 /* slider styles */
 
 .gallery { position: relative;}
+
 .gallery__track {
   display: flex;
   gap: 16px;
