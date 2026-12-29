@@ -992,8 +992,10 @@ textarea{ resize:vertical; min-height:110px; }
 
 /* slider styles */
 
-.gallery { position: relative; }
-
+.gallery { position: relative;
+ background: var(--bg-placeholder);
+ transition: transform var(--transition-base);
+}
 .gallery__track {
   display: flex;
   gap: 16px;
